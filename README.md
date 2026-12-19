@@ -1,79 +1,88 @@
 # design-styles
 
-AI画像生成やWeb/UI制作で使える、3つのビジュアルスタイルの定義集です。
-特定の作品を再現するためのものではなく、色・レイアウト・質感といった
-一般的なデザイン要素を言語化した、汎用的な指示書として作られています。
+English · [日本語](README.ja.md)
 
-## 使い方
+Three visual style definitions for AI image generation and Web/UI design.
+These are general-purpose design briefs describing colors, layouts and
+textures — not guides for reproducing any specific work.
 
-1. 使いたいスタイルを選ぶ
-2. 「プロンプト用キーワード」を画像生成AIやデザイン指示に組み込む
-3. 題材・構図・文字は自分のものに置き換える
+## How to use
 
-## 著作権についての注意
+1. Pick a style
+2. Combine its prompt keywords with your image generation or design brief
+3. Replace the subject, composition and text with your own
 
-- 本書が扱うのは、配色の傾向、レイアウトの型、印刷技法などの一般的な要素です
-- 特定の作家・作品の構図、キャラクター、ロゴ、文章を再現する用途には使わないでください
-- 生成した画像を公開・販売する場合は、利用する生成AIサービスの規約も確認してください
+## Copyright note
+
+- This document covers general elements such as color tendencies, layout
+  patterns and print techniques
+- Do not use it to reproduce a specific artist's or work's composition,
+  characters, logos or text
+- When publishing or selling generated images, also check the terms of the
+  image generation service you use
 
 ---
 
-## 01. Retro Pixel Scene（レトロドット絵シーン）
+## 01. Retro Pixel Scene
 
 ![Retro Pixel Scene sample](sample-01-retro-pixel.jpg)
 
-16bitゲームの画面を思わせる、明るく親しみやすいドット絵スタイル。
-被写体をスプライトのように単純化する。メニュー風のグリッド配置にも、見下ろし型のマップ風シーンにも応用できる。
+A bright, friendly pixel-art style reminiscent of 16-bit games.
+Subjects are simplified like sprites. It works both as a menu-style grid
+and as a top-down map-style scene.
 
-- 背景: スカイブルー `#45C4F0`
-- 文字: 白＋濃い青 `#0B5E83` の縁取り
-- 被写体: パステル寄りの暖色で、影は1〜2階調に抑える
-- 文字: 角の丸いビットマップ風フォント
-- 要素: 星・肉球などの小さなドットアイコン、走査線のような質感
+- Background: sky blue `#45C4F0`
+- Text: white with a deep blue `#0B5E83` outline
+- Subjects: pastel-leaning warm colors, shading kept to 1–2 steps
+- Type: rounded bitmap-style font
+- Elements: small pixel icons such as stars and paw prints, scanline texture
 
-キーワード:
+Keywords:
 `retro 16-bit pixel art, bright cyan background, kawaii sprites, pastel shading, outlined white pixel text, nostalgic game scene, star and paw accents`
 
-## 02. Engraved Monochrome（銅版画風モノクロ）
+## 02. Engraved Monochrome
 
 ![Engraved Monochrome sample](sample-02-engraved.jpg)
 
-白と黒だけで立体感と緊張感を出す、エッチング風のスタイル。
-灰色は使わず、線の密度と間隔だけで明暗を作る。
+An etching-style look that creates depth and tension with black and white
+only. No gray — light and shade come purely from line density and spacing.
 
-- 背景: 純白 `#FFFFFF`
-- 線: 黒 `#000000`、中間調は線密度で表現
-- 技法: クロスハッチング、等高線状の平行線、放射状の直線
-- 構図: 対角線の動き、放射状の広がり、同心円など、線の流れで緊張感を作る
+- Background: pure white `#FFFFFF`
+- Lines: black `#000000`, midtones from line density
+- Technique: cross-hatching, contour-like parallel lines, radial strokes
+- Composition: diagonal movement, radial spreads, concentric circles —
+  tension built from the flow of lines
 
-キーワード:
+Keywords:
 `monochrome etching, intricate cross-hatching, contour lines, radial spikes, black ink on pure white, vintage engraving, surreal composition`
 
-## 03. Halftone Poster（網点ポスター）
+## 03. Halftone Poster
 
 ![Halftone Poster sample](sample-03-halftone.jpg)
 
-リソグラフ印刷のような網点の粗さと、蛍光色に近い配色のポスタースタイル。
-題材は風景・物体・人物など自由。大きなモチーフを網点で描き、文字は白抜きで大きく入れる。
+A poster style with the rough halftone dots of risograph printing and
+near-fluorescent colors. The subject is free — landscape, object or
+person — drawn as a large halftone motif with big white title text.
 
-- 背景: アシッドグリーン `#97E04F` / ピンク `#F28BB4` / 紫 `#B39DDB` のマーブル
-- 網点: 黄 `#F9E04B` / 赤 `#E53935` / 青 `#1E88E5` の重ね合わせ
-- 文字: 白 `#FFFFFF`、幅の広いサンセリフ
-- 要素: 粗いハーフトーン、印刷のズレ、大胆なタイトル配置
+- Background: marble of acid green `#97E04F`, pink `#F28BB4`, purple `#B39DDB`
+- Halftone dots: layered yellow `#F9E04B`, red `#E53935`, blue `#1E88E5`
+- Text: white `#FFFFFF`, wide sans-serif
+- Elements: coarse halftone, print misregistration, bold title placement
 
-キーワード:
+Keywords:
 `halftone poster, risograph print, acid green pink purple marble, CMYK dot matrix, bold wide white typography, bold poster layout`
 
 ---
 
-## 推奨フォント（無料で使えるもの）
+## Recommended fonts (free to use)
 
-見本画像の文字はAI生成のため実在のフォントではありません。再現する場合は以下が近い組み合わせです。
+The text in the sample images is AI-generated, not a real font.
+For a close match, use:
 
-- 見出し: Archivo / Inter（太字）
-- 数字・ラベル: JetBrains Mono
-- 日本語: Noto Sans JP（太字）
+- Headings: Archivo / Inter (bold)
+- Numbers and labels: JetBrains Mono
+- Japanese: Noto Sans JP (bold)
 
-## ライセンス
+## License
 
-CC BY 4.0（表示すれば自由に利用・改変できます）
+CC BY 4.0 (free to use and adapt with attribution)
